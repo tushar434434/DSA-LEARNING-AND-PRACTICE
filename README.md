@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/2747-count-zero-request-servers) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -281,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -373,4 +376,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/1201-ugly-number-iii) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/tushar434434/DSA-LEARNING-AND-PRACTICE/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
